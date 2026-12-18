@@ -119,7 +119,7 @@ const server = createServer((req, res) => {
   res.writeHead(404, { "Content-Type": TYPES[".html"] }).end(readFileSync(join(DIST, "404.html")));
 });
 
-await new Promise((r) => server.listen(0, "127.0.0.1", r));
+await new Promise((r) => server.listen(Number(process.env.SEO_SERVE) || 0, "127.0.0.1", r));
 const origin = `http://127.0.0.1:${server.address().port}`;
 console.log(`\nHTTP (simulación de Vercel en ${origin})`);
 const expect = [
@@ -134,7 +134,13 @@ for (const [p, code, loc] of expect) {
   const extra = code === 200 && html ? ` · ${attr(html, /<title>([^<]*)<\/title>/)}` : "";
   ok(r.status === code && (!loc || got === loc), `${p} → ${r.status}${got ? ` ${got}` : ""}${extra}`);
 }
-server.close();
+if (process.env.SEO_SERVE) {
+  // Deja el servidor abierto para check-seo-render.mjs (Ctrl+C para cerrar).
+  console.log(`\nServidor abierto en ${origin} (SEO_SERVE)`);
+  if (fails) process.exit(1);
+} else {
+  server.close();
+}
 
 console.log(fails ? `\n✗ ${fails} comprobaciones fallidas` : "\n✓ Todo correcto");
-process.exit(fails ? 1 : 0);
+if (!process.env.SEO_SERVE) process.exit(fails ? 1 : 0);
