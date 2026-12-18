@@ -7,7 +7,9 @@
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
-    "shots": "node --experimental-strip-types --disable-warning=ExperimentalWarning scripts/capture-screenshots.mjs"
+    "shots": "node --experimental-strip-types --disable-warning=ExperimentalWarning scripts/capture-screenshots.mjs",
+    "check:seo": "node scripts/check-seo.mjs",
+    "check:seo:render": "node scripts/check-seo-render.mjs"
   },
   "dependencies": {
     "@react-three/fiber": "^8.18.0",
