@@ -45,7 +45,7 @@ export interface SeoRoute {
 export const ROUTES: SeoRoute[] = [
   {
     path: "/",
-    title: "CtrlHack | Desarrollo de software en La Paz, Bolivia",
+    title: "CtrlHack | Desarrollo de software en Bolivia",
     description:
       "CtrlHack es una empresa boliviana de desarrollo de software: páginas web, aplicaciones y sistemas a medida para emprendedores y empresas.",
     priority: 1,
