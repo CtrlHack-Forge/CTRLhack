@@ -1,0 +1,15 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "trailingSlash": false,
+  "redirects": [
+    { "source": "/contacto", "destination": "/#contacto", "permanent": true }
+  ],
+  "rewrites": [
+    { "source": "/servicios", "destination": "/servicios/index.html" },
+    { "source": "/servicios/web", "destination": "/servicios/web/index.html" },
+    { "source": "/servicios/apps", "destination": "/servicios/apps/index.html" },
+    { "source": "/servicios/sistemas", "destination": "/servicios/sistemas/index.html" },
+    { "source": "/productos", "destination": "/productos/index.html" },
+    { "source": "/portafolio", "destination": "/portafolio/index.html" }
+  ]
+}
