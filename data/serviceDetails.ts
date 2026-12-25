@@ -15,7 +15,19 @@ export type ServiceArtId =
   | "sistemas-management"
   | "sistemas-automation"
   | "sistemas-tools"
-  | "sistemas-integration";
+  | "sistemas-integration"
+  | "seg-protection"
+  | "seg-audit"
+  | "seg-monitoring"
+  | "seg-access"
+  | "auto-flows"
+  | "auto-bots"
+  | "auto-sync"
+  | "auto-reports"
+  | "ia-assistants"
+  | "ia-docs"
+  | "ia-analysis"
+  | "ia-integration";
 
 export interface ServiceFeature {
   title: string;
@@ -24,7 +36,7 @@ export interface ServiceFeature {
 }
 
 export interface ServiceDetail {
-  id: "web" | "apps" | "sistemas";
+  id: "web" | "apps" | "sistemas" | "ciberseguridad" | "automatizaciones" | "ia";
   eyebrow: string;
   title: string;
   lead: string;
@@ -156,5 +168,119 @@ export const serviceDetails: Record<ServiceDetail["id"], ServiceDetail> = {
     ctaTitle: "¿Qué proceso te está quitando tiempo?",
     ctaDescription: "Cuéntanos cómo trabajas hoy — nosotros te decimos qué se puede automatizar.",
     ctaLabel: "Cuéntanos qué necesitas",
+  },
+  ciberseguridad: {
+    id: "ciberseguridad",
+    eyebrow: "Servicios · Ciberseguridad",
+    title: "Protege lo que ya construiste",
+    lead: "Revisamos y reforzamos la seguridad de tus sitios, aplicaciones y sistemas antes de que un problema te lo cobre caro.",
+    statement: "La seguridad no se nota cuando funciona, y se nota muchísimo cuando falla.",
+    story:
+      "En Ctrlhack Ciberseguridad buscamos los puntos débiles de tu proyecto — accesos, datos, configuraciones — y los cerramos, con un plan claro de qué se encontró y qué se hizo.",
+    note: "Sirve tanto para proyectos que ya están en producción como para los que apenas se están construyendo y quieren nacer bien protegidos.",
+    featuresLabel: "Qué hacemos",
+    features: [
+      {
+        title: "Protección de sitios y apps",
+        description: "Configuración segura, HTTPS, protección contra ataques comunes y manejo correcto de datos de usuarios.",
+        art: "seg-protection",
+      },
+      {
+        title: "Auditorías y revisión",
+        description: "Revisamos tu código, configuración e infraestructura y te entregamos un informe claro, sin jerga innecesaria.",
+        art: "seg-audit",
+      },
+      {
+        title: "Monitoreo y alertas",
+        description: "Vigilamos actividad sospechosa para que te enteres a tiempo, no cuando ya es tarde.",
+        art: "seg-monitoring",
+      },
+      {
+        title: "Accesos y permisos",
+        description: "Quién puede entrar a qué: contraseñas, doble factor, roles y respaldos bien resueltos.",
+        art: "seg-access",
+      },
+    ],
+    examplesLabel: "Tipos de proyectos",
+    examples: ["Revisión de seguridad de un sitio", "Auditoría de una aplicación", "Plan de respaldos y accesos", "Protección tras un incidente"],
+    ctaTitle: "¿Tu proyecto está realmente protegido?",
+    ctaDescription: "Cuéntanos qué tienes en línea — te decimos dónde están los riesgos.",
+    ctaLabel: "Pide una revisión",
+  },
+  automatizaciones: {
+    id: "automatizaciones",
+    eyebrow: "Servicios · Automatizaciones",
+    title: "Que lo repetitivo se haga solo",
+    lead: "Automatizamos tareas concretas de tu día a día, sin que necesites un sistema completo para lograrlo.",
+    statement: "No todo problema necesita un sistema nuevo. A veces basta con que dos cosas que ya usas empiecen a hablarse.",
+    story:
+      "En Ctrlhack Automatizaciones tomamos esas tareas manuales — copiar datos, enviar avisos, generar reportes — y las convertimos en flujos que corren solos, rápidos de montar.",
+    note: "Si más adelante lo que automatizamos crece, puede evolucionar a un sistema completo. Pero no tienes que empezar por ahí.",
+    featuresLabel: "Qué construimos",
+    features: [
+      {
+        title: "Flujos automáticos",
+        description: "Cuando pasa A, se hace B: de un formulario a tu hoja de cálculo, de una venta a una factura.",
+        art: "auto-flows",
+      },
+      {
+        title: "Bots y notificaciones",
+        description: "Mensajes y avisos automáticos por WhatsApp, correo o Telegram, justo cuando hacen falta.",
+        art: "auto-bots",
+      },
+      {
+        title: "Sincronización de herramientas",
+        description: "Tus datos al día en todos lados, sin copiar y pegar entre aplicaciones.",
+        art: "auto-sync",
+      },
+      {
+        title: "Reportes automáticos",
+        description: "La información que necesitas, recopilada y enviada sola con la frecuencia que elijas.",
+        art: "auto-reports",
+      },
+    ],
+    examplesLabel: "Tipos de proyectos",
+    examples: ["Avisos automáticos a clientes", "Carga de datos entre herramientas", "Reportes semanales automáticos", "Respuestas automáticas por chat"],
+    ctaTitle: "¿Qué tarea te gustaría no volver a hacer a mano?",
+    ctaDescription: "Cuéntanos cuál es y vemos si se puede automatizar.",
+    ctaLabel: "Cuéntanos qué automatizar",
+  },
+  ia: {
+    id: "ia",
+    eyebrow: "Servicios · Inteligencia artificial",
+    title: "Inteligencia artificial que sí te sirve",
+    lead: "Aplicamos IA a problemas concretos de tu negocio, como solución propia, sin que tengas que construir un sistema alrededor.",
+    statement: "La IA no es una moda que hay que tener: es una herramienta, y vale lo que el problema que resuelve.",
+    story:
+      "En Ctrlhack IA identificamos dónde puede ahorrarte tiempo o mejorar decisiones — atención al cliente, lectura de documentos, análisis de datos — y la ponemos a trabajar con tu información.",
+    note: "Probamos primero en chico, medimos si funciona de verdad y recién ahí lo hacemos crecer.",
+    featuresLabel: "Qué construimos",
+    features: [
+      {
+        title: "Asistentes y chatbots",
+        description: "Atención y consultas 24/7, entrenados con la información de tu negocio.",
+        art: "ia-assistants",
+      },
+      {
+        title: "Lectura de documentos",
+        description: "Extraemos y ordenamos datos de facturas, contratos y formularios sin escribirlos a mano.",
+        art: "ia-docs",
+      },
+      {
+        title: "Análisis y predicción",
+        description: "Encontramos patrones en tus datos para decidir con más claridad.",
+        art: "ia-analysis",
+      },
+      {
+        title: "IA dentro de tus herramientas",
+        description: "La conectamos a lo que ya usas, para que ayude donde trabajas hoy.",
+        art: "ia-integration",
+      },
+    ],
+    examplesLabel: "Tipos de proyectos",
+    examples: ["Chatbot de atención", "Lectura automática de documentos", "Resúmenes y reportes con IA", "Asistente interno para tu equipo"],
+    ctaTitle: "¿Cómo podría ayudarte la IA?",
+    ctaDescription: "Cuéntanos tu caso — te decimos con honestidad si vale la pena y por dónde empezar.",
+    ctaLabel: "Hablemos de IA",
   },
 };

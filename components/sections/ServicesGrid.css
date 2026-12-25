@@ -80,6 +80,7 @@
   aspect-ratio: 4 / 3;
   transition: transform var(--dur-base) var(--ease-out), filter var(--dur-base) var(--ease-out);
 }
+.service-image .sa { padding: 6px 4px; }
 .service-image img {
   width: 100%;
   height: 100%;

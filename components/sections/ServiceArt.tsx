@@ -226,6 +226,180 @@ const SCENES: Record<ServiceArtId, ReactElement> = {
       <path className="s" d="M92 60H108M100 52V68" />
     </>
   ),
+
+  // ------------------------------------------------------- CIBERSEGURIDAD
+  "seg-protection": (
+    <>
+      <path className="f draw" pathLength={1} d="M100 10L156 30V62C156 88 132 104 100 112C68 104 44 88 44 62V30Z" />
+      <path className="d" d="M100 22L144 38V62C144 80 126 93 100 100C74 93 56 80 56 62V38Z" />
+      <rect className="h pop" x="86" y="52" width="28" height="24" rx="4" style={dl(300)} />
+      <path className="s" d="M92 52v-6a8 8 0 0 1 16 0v6" />
+      <circle className="c pulse" cx="100" cy="64" r="3" />
+      <g className="float">
+        <circle className="f" cx="168" cy="96" r="10" />
+        <path className="s" d="M163 96l3.5 3.5 6.5-7" />
+      </g>
+    </>
+  ),
+  "seg-audit": (
+    <>
+      <rect className="f draw" pathLength={1} x="22" y="12" width="92" height="96" rx="6" />
+      <path className="d draw" pathLength={1} d="M34 32H100M34 46H92M34 60H100M34 74H80" style={dl(200)} />
+      <rect className="h pop" x="34" y="84" width="40" height="12" rx="3" style={dl(500)} />
+      <g className="float">
+        <circle className="f" cx="136" cy="60" r="26" />
+        <circle className="s" cx="136" cy="60" r="18" />
+        <path className="s" d="M149 73L166 90" />
+        <path className="s" d="M129 60l5 5 9-10" />
+      </g>
+    </>
+  ),
+  "seg-monitoring": (
+    <>
+      <rect className="f draw" pathLength={1} x="16" y="16" width="168" height="88" rx="7" />
+      <path className="d" d="M16 36H184" />
+      <path className="s draw" pathLength={1} d="M26 80L48 80 58 56 72 90 88 48 102 74 120 74 134 64 174 64" style={dl(300)} />
+      <circle className="h pulse" cx="88" cy="48" r="5" />
+      <g className="pop" style={dl(700)}>
+        <circle className="h" cx="168" cy="26" r="5" />
+        <path className="d" d="M30 26H70" />
+      </g>
+    </>
+  ),
+  "seg-access": (
+    <>
+      <circle className="d dash spin" cx="100" cy="60" r="50" />
+      <circle className="f" cx="100" cy="60" r="22" />
+      <circle className="s" cx="100" cy="53" r="7" />
+      <path className="s" d="M86 74Q100 62 114 74" />
+      <g className="pop" style={dl(300)}>
+        <rect className="h" x="22" y="40" width="30" height="40" rx="5" />
+        <circle className="c" cx="37" cy="56" r="4" />
+        <path className="c" d="M37 60v8" />
+      </g>
+      <g className="pop" style={dl(450)}>
+        <rect className="f" x="148" y="40" width="30" height="40" rx="5" />
+        <path className="s" d="M156 54H170M156 62H170M156 70H164" />
+      </g>
+    </>
+  ),
+
+  // ---------------------------------------------------- AUTOMATIZACIONES
+  "auto-flows": (
+    <>
+      <rect className="f pop" x="14" y="44" width="40" height="32" rx="6" style={dl(100)} />
+      <path className="s" d="M24 56H44M24 64H38" />
+      <path className="s flow" d="M54 60H76M124 60H146" />
+      <polygon className="h pulse" points="100,34 122,47 122,73 100,86 78,73 78,47" />
+      <path className="s" d="M92 60l6 6 10-12" />
+      <rect className="f pop" x="146" y="44" width="40" height="32" rx="6" style={dl(300)} />
+      <path className="s" d="M156 54H176M156 62H176M156 70H168" />
+      <circle className="h float" cx="100" cy="102" r="3" />
+    </>
+  ),
+  "auto-bots": (
+    <>
+      <rect className="f draw" pathLength={1} x="62" y="30" width="76" height="60" rx="12" />
+      <path className="s" d="M100 30V18" />
+      <circle className="h pulse" cx="100" cy="14" r="4" />
+      <circle className="s" cx="84" cy="56" r="6" />
+      <circle className="s" cx="116" cy="56" r="6" />
+      <path className="s" d="M88 74H112" />
+      <g className="pop float" style={dl(300)}>
+        <rect className="h" x="146" y="22" width="40" height="22" rx="8" />
+        <path className="c" d="M154 33H178" />
+      </g>
+      <g className="pop" style={dl(500)}>
+        <rect className="d solid" x="14" y="78" width="40" height="22" rx="8" />
+        <path className="s" d="M22 89H46" />
+      </g>
+    </>
+  ),
+  "auto-sync": (
+    <>
+      <rect className="f draw" pathLength={1} x="12" y="34" width="46" height="52" rx="6" />
+      <rect className="f draw" pathLength={1} x="142" y="34" width="46" height="52" rx="6" />
+      <path className="d" d="M20 48H50M20 60H44M20 72H50M150 48H180M150 60H174M150 72H180" />
+      <path className="s spin" style={{ transformBox: "fill-box", transformOrigin: "center" }} d="M84 52A18 18 0 0 1 116 56M116 68A18 18 0 0 1 84 64" />
+      <path className="s" d="M116 48v8h-8M84 72v-8h8" />
+    </>
+  ),
+  "auto-reports": (
+    <>
+      <rect className="f draw" pathLength={1} x="20" y="12" width="104" height="96" rx="6" />
+      <rect className="h pop" x="32" y="70" width="14" height="28" rx="2" style={dl(250)} />
+      <rect className="d pop" x="54" y="54" width="14" height="44" rx="2" style={dl(350)} />
+      <rect className="h pop" x="76" y="38" width="14" height="60" rx="2" style={dl(450)} />
+      <rect className="d pop" x="98" y="26" width="14" height="72" rx="2" style={dl(550)} />
+      <g className="float">
+        <circle className="f" cx="156" cy="40" r="22" />
+        <path className="s" d="M144 40h24M162 32l8 8-8 8" />
+      </g>
+      <rect className="d pop" x="140" y="76" width="44" height="26" rx="4" style={dl(650)} />
+    </>
+  ),
+
+  // ------------------------------------------------------------------ IA
+  "ia-assistants": (
+    <>
+      <rect className="f draw" pathLength={1} x="14" y="14" width="104" height="48" rx="12" />
+      <path className="d" d="M28 30H100M28 44H84" />
+      <rect className="h pop" x="82" y="68" width="104" height="38" rx="12" style={dl(300)} />
+      <circle className="c pulse" cx="100" cy="87" r="3" />
+      <circle className="c pulse" cx="112" cy="87" r="3" style={dl(200)} />
+      <circle className="c pulse" cx="124" cy="87" r="3" style={dl(400)} />
+      <g className="float">
+        <path className="s" d="M160 22l4 10 10 4-10 4-4 10-4-10-10-4 10-4z" />
+      </g>
+    </>
+  ),
+  "ia-docs": (
+    <>
+      <rect className="f draw" pathLength={1} x="22" y="12" width="78" height="96" rx="6" />
+      <path className="d" d="M34 32H88M34 46H88M34 60H76M34 74H88M34 88H70" />
+      <path className="s flow" d="M100 60H124" />
+      <g className="pop" style={dl(300)}>
+        <rect className="h" x="126" y="22" width="60" height="16" rx="4" />
+        <rect className="d solid" x="126" y="46" width="60" height="16" rx="4" />
+        <rect className="h" x="126" y="70" width="60" height="16" rx="4" />
+        <path className="c" d="M134 30H160M134 78H170" />
+      </g>
+      <g className="float">
+        <path className="s" d="M92 100l3 7 7 3-7 3-3 7-3-7-7-3 7-3z" />
+      </g>
+    </>
+  ),
+  "ia-analysis": (
+    <>
+      <path className="d" d="M20 100H184M20 100V16" />
+      <circle className="h pop" cx="44" cy="80" r="4" style={dl(200)} />
+      <circle className="h pop" cx="66" cy="68" r="4" style={dl(280)} />
+      <circle className="h pop" cx="88" cy="72" r="4" style={dl(360)} />
+      <circle className="h pop" cx="110" cy="52" r="4" style={dl(440)} />
+      <circle className="h pop" cx="132" cy="44" r="4" style={dl(520)} />
+      <path className="s draw" pathLength={1} d="M30 86L132 40" style={dl(600)} />
+      <path className="d dash" d="M132 40L176 20" />
+      <circle className="f pulse" cx="176" cy="20" r="8" />
+      <path className="s" d="M172 20h8M176 16v8" />
+    </>
+  ),
+  "ia-integration": (
+    <>
+      <circle className="f" cx="100" cy="60" r="24" />
+      <path className="s" d="M100 46l4 10 10 4-10 4-4 10-4-10-10-4 10-4z" />
+      <path className="d flow" d="M76 60H46M124 60H154M100 36V16M100 84V104" />
+      <g className="pop" style={dl(200)}>
+        <rect className="f" x="14" y="46" width="32" height="28" rx="5" />
+        <path className="d" d="M20 56H40M20 64H34" />
+      </g>
+      <g className="pop" style={dl(300)}>
+        <rect className="f" x="154" y="46" width="32" height="28" rx="5" />
+        <path className="d" d="M160 56H180M160 64H174" />
+      </g>
+      <rect className="h pop" x="84" y="4" width="32" height="14" rx="4" style={dl(400)} />
+      <rect className="d pop" x="84" y="102" width="32" height="14" rx="4" style={dl(500)} />
+    </>
+  ),
 };
 
 export function ServiceArt({ id }: { id: ServiceArtId }) {

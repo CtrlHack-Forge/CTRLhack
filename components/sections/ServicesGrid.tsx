@@ -2,10 +2,12 @@ import { useEffect, useRef, useState, type PointerEvent } from "react";
 import { entryOutOfView } from "../ui/entryOutOfView";
 import { TransitionLink as Link } from "../ui/TransitionLink";
 import { services } from "../../data/services";
+import { ServiceArt } from "./ServiceArt";
 import imgWeb from "../../assets/cobre/1.png";
 import imgApps from "../../assets/cobre/2.png";
 import imgSistemas from "../../assets/cobre/3.png";
 import imgProductos from "../../assets/cobre/4.png";
+import "./ServiceDetail.css"; // vocabulario .sa de las ilustraciones SVG
 import "./ServicesGrid.css";
 
 // Assets 1–4 ya generados/recortados — asignación fija, no reordenar.
@@ -44,7 +46,7 @@ function useCardTilt() {
   return { ref, handlePointerMove, resetTilt };
 }
 
-function ServiceCard({ id, name, teaser, path, index }: (typeof services)[number] & { index: number }) {
+function ServiceCard({ id, name, teaser, path, cardArt, index }: (typeof services)[number] & { index: number }) {
   const { ref, handlePointerMove, resetTilt } = useCardTilt();
 
   return (
@@ -57,7 +59,11 @@ function ServiceCard({ id, name, teaser, path, index }: (typeof services)[number
     >
       <span className="service-card-spotlight" aria-hidden="true" />
       <span className="service-image">
-        <img src={SERVICE_IMAGES[id]} alt="" loading={index === 0 ? "eager" : "lazy"} />
+        {SERVICE_IMAGES[id] ? (
+          <img src={SERVICE_IMAGES[id]} alt="" loading={index === 0 ? "eager" : "lazy"} />
+        ) : (
+          cardArt && <ServiceArt id={cardArt} />
+        )}
       </span>
       <span className="service-card-body">
         <h3>{name}</h3>

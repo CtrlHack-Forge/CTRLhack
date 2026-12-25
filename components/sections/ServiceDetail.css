@@ -141,6 +141,7 @@
   transition: opacity 0.6s var(--ease) calc(0.45s + var(--i, 0) * 0.12s), scale 0.6s var(--ease) calc(0.45s + var(--i, 0) * 0.12s),
     translate 0.45s var(--ease-out), border-color var(--dur-fast) var(--ease-out), color var(--dur-fast) var(--ease-out);
 }
+.svc-v-art { width: 76%; aspect-ratio: 200 / 120; }
 .reveal.in .svc-v-img { animation: svc-float 6.5s ease-in-out infinite alternate; }
 .reveal.in .svc-v-glow { animation: svc-breathe 7s ease-in-out infinite alternate; }
 .reveal.in .svc-v-rings .ring-a { animation: svc-spin 70s linear infinite; }

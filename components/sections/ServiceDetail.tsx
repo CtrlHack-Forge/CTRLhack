@@ -20,7 +20,9 @@ import "./ServiceDetail.css";
 //
 // Todo el movimiento cuelga de <Reveal> (.reveal.in): solo corre con el bloque
 // en pantalla y no existe con prefers-reduced-motion.
-const SERVICE_IMAGES: Record<ServiceDetailData["id"], string> = {
+// Los servicios sin imagen de marca (ciberseguridad, automatizaciones, IA) usan
+// su primera ilustración SVG en grande.
+const SERVICE_IMAGES: Partial<Record<ServiceDetailData["id"], string>> = {
   web: imgWeb,
   apps: imgApps,
   sistemas: imgSistemas,
@@ -62,7 +64,13 @@ function ServiceVisual({ detail }: ServiceDetailProps) {
         </svg>
         <div className="svc-v-scroll">
           <div className="svc-v-tilt">
-            <img className="svc-v-img" src={SERVICE_IMAGES[detail.id]} alt="" loading="eager" />
+            {SERVICE_IMAGES[detail.id] ? (
+              <img className="svc-v-img" src={SERVICE_IMAGES[detail.id]} alt="" loading="eager" />
+            ) : (
+              <div className="svc-v-img svc-v-art">
+                <ServiceArt id={detail.features[0].art} />
+              </div>
+            )}
           </div>
         </div>
 

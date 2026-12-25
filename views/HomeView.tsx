@@ -44,6 +44,32 @@ const TAGLINE_ITEMS = [
     ),
   },
   {
+    label: "Ciberseguridad",
+    icon: (
+      <svg viewBox="0 0 16 16" fill="none">
+        <path d="M8 1.5 13.5 3.5v4.2c0 3-2.3 5.4-5.5 6.8-3.2-1.4-5.5-3.8-5.5-6.8V3.5L8 1.5Z" stroke="currentColor" strokeLinejoin="round" />
+        <path d="M5.8 8l1.6 1.6L10.4 6.4" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" />
+      </svg>
+    ),
+  },
+  {
+    label: "Automatizaciones",
+    icon: (
+      <svg viewBox="0 0 16 16" fill="none">
+        <path d="M13 6.5A5 5 0 0 0 3.6 5M3 9.5A5 5 0 0 0 12.4 11" stroke="currentColor" strokeLinecap="round" />
+        <path d="M3.4 2.2v3h3M12.6 13.8v-3h-3" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" />
+      </svg>
+    ),
+  },
+  {
+    label: "IA",
+    icon: (
+      <svg viewBox="0 0 16 16" fill="none">
+        <path d="M8 1.5 9.4 6.6 14.5 8 9.4 9.4 8 14.5 6.6 9.4 1.5 8l5.1-1.4L8 1.5Z" stroke="currentColor" strokeLinejoin="round" />
+      </svg>
+    ),
+  },
+  {
     label: "Productos propios",
     icon: (
       <svg viewBox="0 0 16 16" fill="none">
@@ -63,7 +89,7 @@ export default function HomeView() {
     <>
       <Meta
         title="CTRLHACK — ¿Tienes una idea? Hagámosla realidad"
-        description="CTRLHACK crea contigo páginas web, aplicaciones y sistemas que convierten tus ideas en algo real y que funciona."
+        description="CTRLHACK crea contigo páginas web, aplicaciones, sistemas, ciberseguridad, automatizaciones e inteligencia artificial que convierten tus ideas en algo real y que funciona."
       />
       <Hero
         title={
@@ -77,7 +103,7 @@ export default function HomeView() {
             </span>
           </>
         }
-        lead="Creamos contigo páginas web, aplicaciones y sistemas que convierten tus ideas en algo real y que funciona."
+        lead="Creamos contigo páginas web, aplicaciones, sistemas, ciberseguridad, automatizaciones e inteligencia artificial que convierten tus ideas en algo real y que funciona."
         variant="home"
         cta={{
           label: "Cuéntanos tu idea",
